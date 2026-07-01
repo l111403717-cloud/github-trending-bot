@@ -1,0 +1,32 @@
+analyzer:
+  api_key: sk-cgfocbc3r7qm98fnxllq8ikt5vxh9g2k1q5mr0m7gppwcxou
+  api_url: https://api.xiaomimimo.com/v1
+  backup_api_key: 
+  backup_model: qwen-turbo
+  backup_provider: qwen
+  model: mimo-v2.5-pro
+  provider: anthropic
+collector:
+  backup_api: https://api.newrank.cn/api/v1/douyin/hot
+  douyin_api: https://www.douyin.com/aweme/v1/web/hot/search/list/
+  retry_times: 3
+  timeout: 30
+  user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+email:
+  receiver_email: l111403717@gmail.com
+  sender_email: l111403717@gmail.com
+  sender_password: wrxpkofpzdubykrp
+  smtp_port: 587
+  smtp_server: smtp.gmail.com
+logging:
+  backup_count: 5
+  file: logs/app.log
+  level: INFO
+  max_bytes: 10485760
+schedule:
+  collect_cron: 0 3 * * *
+  send_cron: 0 8 * * *
+storage:
+  history_file: data/history.json
+  retention_days: 30
+
